@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": { "item": "minecraft:diamond" },
+    "B": { "item": "minecraft:ender_eye" },
+    "C": { "item": "aerodrive:propulsion_core_mk3" }
+  },
+  "result": { "id": "aerodrive:propulsion_core_mk4", "count": 1 }
+}

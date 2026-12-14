@@ -1,0 +1,18 @@
+# Gradle and IDE output
+.gradle/
+build/
+out/
+run/
+.idea/
+*.iml
+
+# Local Minecraft runtime data
+config/
+logs/
+saves/
+crash-reports/
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

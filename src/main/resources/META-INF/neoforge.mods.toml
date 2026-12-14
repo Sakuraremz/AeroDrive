@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''
+Supersonic propulsion flight with a high-speed chunk scheduler.
+超音速推进飞行 + 高速区块调度引擎。
+'''
+
+[[mixins]]
+config="aerodrive.mixins.json"
+
+# optional: Xaero's World Map right-click "navigate here" (the mixins only apply when that mod is installed)
+[[mixins]]
+config="aerodrive.xaero.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId="xaeroworldmap"
+type="optional"
+versionRange="[1.30,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

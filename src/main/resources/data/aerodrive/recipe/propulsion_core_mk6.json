@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": { "item": "minecraft:netherite_ingot" },
+    "B": { "item": "minecraft:dragon_breath" },
+    "C": { "item": "aerodrive:propulsion_core_mk5" }
+  },
+  "result": { "id": "aerodrive:propulsion_core_mk6", "count": 1 }
+}

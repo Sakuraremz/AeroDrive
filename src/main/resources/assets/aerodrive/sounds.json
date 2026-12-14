@@ -1,0 +1,182 @@
+{
+  "engine_hum": {
+    "sounds": [
+      {
+        "name": "aerodrive:engine_hum"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.engine_hum"
+  },
+  "engine_whine": {
+    "sounds": [
+      {
+        "name": "aerodrive:engine_whine"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.engine_whine"
+  },
+  "jet_roar": {
+    "sounds": [
+      {
+        "name": "aerodrive:jet_roar"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.jet_roar"
+  },
+  "wind": {
+    "sounds": [
+      {
+        "name": "aerodrive:wind"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.wind"
+  },
+  "overdrive_loop": {
+    "sounds": [
+      {
+        "name": "aerodrive:overdrive_loop"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.overdrive_loop"
+  },
+  "sonic_boom": {
+    "sounds": [
+      {
+        "name": "aerodrive:sonic_boom"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.sonic_boom"
+  },
+  "sonic_boom_far": {
+    "sounds": [
+      {
+        "name": "aerodrive:sonic_boom_far"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.sonic_boom_far"
+  },
+  "engine_start": {
+    "sounds": [
+      {
+        "name": "aerodrive:engine_start"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.engine_start"
+  },
+  "engine_stop": {
+    "sounds": [
+      {
+        "name": "aerodrive:engine_stop"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.engine_stop"
+  },
+  "overdrive_engage": {
+    "sounds": [
+      {
+        "name": "aerodrive:overdrive_engage"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.overdrive_engage"
+  },
+  "flyby": {
+    "sounds": [
+      {
+        "name": "aerodrive:flyby"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.flyby"
+  },
+  "hud_boot": {
+    "sounds": [
+      {
+        "name": "aerodrive:hud_boot"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.hud_boot"
+  },
+  "hud_beep": {
+    "sounds": [
+      {
+        "name": "aerodrive:hud_beep"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.hud_beep"
+  },
+  "warning": {
+    "sounds": [
+      {
+        "name": "aerodrive:warning"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.warning"
+  },
+  "impact": {
+    "sounds": [
+      {
+        "name": "aerodrive:impact"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.impact"
+  },
+  "flyby_fast": {
+    "sounds": [
+      {
+        "name": "aerodrive:flyby_fast"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.flyby_fast"
+  },
+  "flyby_supersonic": {
+    "sounds": [
+      {
+        "name": "aerodrive:flyby_supersonic"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.flyby_supersonic"
+  },
+  "remote_drive": {
+    "sounds": [ { "name": "aerodrive:remote_drive" } ],
+    "subtitle": "subtitles.aerodrive.engine_hum"
+  },
+  "remote_jet": {
+    "sounds": [
+      {
+        "name": "aerodrive:remote_jet"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.remote_jet"
+  },
+  "remote_jet_far": {
+    "sounds": [
+      {
+        "name": "aerodrive:remote_jet_far"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.remote_jet_far"
+  },
+  "meteor_charge": {
+    "sounds": [
+      {
+        "name": "aerodrive:meteor_charge"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.meteor_charge"
+  },
+  "meteor_release": {
+    "sounds": [
+      {
+        "name": "aerodrive:meteor_release"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.meteor_release"
+  },
+  "meteor_loop": {
+    "sounds": [
+      {
+        "name": "aerodrive:meteor_loop"
+      }
+    ],
+    "subtitle": "subtitles.aerodrive.meteor_loop"
+  }
+}

@@ -1,0 +1,43 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.+'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = mod_id }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+// Compile-only stubs of the few Xaero's World Map classes the optional integration touches (never packaged; the
+// integration's mixins are @Pseudo and only apply when Xaero's World Map is installed).
+sourceSets { xaeroStubs }
+neoForge { addModdingDependenciesTo(sourceSets.xaeroStubs) }
+dependencies { compileOnly sourceSets.xaeroStubs.output }
+
+tasks.withType(ProcessResources).configureEach {
+    var props = [minecraft_version: minecraft_version, neo_version: neo_version,
+                 mod_id: mod_id, mod_name: mod_name, mod_version: mod_version, mod_authors: mod_authors]
+    inputs.properties props
+    filesMatching(['META-INF/neoforge.mods.toml']) { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+def flightPathTest = tasks.register('flightPathTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output
+    mainClass = 'com.sakura.aerodrive.common.FlightPathTest'
+}
+check.dependsOn flightPathTest

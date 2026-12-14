@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": { "item": "minecraft:diamond_block" },
+    "B": { "item": "minecraft:end_crystal" },
+    "C": { "item": "aerodrive:propulsion_core_mk4" }
+  },
+  "result": { "id": "aerodrive:propulsion_core_mk5", "count": 1 }
+}

@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.sakura.aerodrive.mixin.xaero",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GuiMapMixin",
+    "WaypointReaderMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

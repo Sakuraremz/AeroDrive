@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["ABA", "BCB", "ABA"],
+  "key": {
+    "A": { "item": "minecraft:redstone_block" },
+    "B": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "aerodrive:propulsion_core_mk1" }
+  },
+  "result": { "id": "aerodrive:propulsion_core_mk2", "count": 1 }
+}

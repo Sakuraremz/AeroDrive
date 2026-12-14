@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sakura.aerodrive.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChunkMapMixin",
+    "PlayerPoseMixin",
+    "EntityChunkLoadMixin",
+    "ServerChunkCacheMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ServerPlayerMixin"
+  ],
+  "client": [
+    "CameraMixin",
+    "CoreInHandMixin",
+    "FlightVisibilityMixin",
+    "EntityTurnMixin",
+    "HumanoidModelMixin",
+    "PlayerRendererMixin",
+    "PlayerTravelMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
